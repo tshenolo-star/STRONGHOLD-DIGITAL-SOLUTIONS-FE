@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 60h70l20 20h60"/>
+    <path d="M240 150h-60l-20 20H90"/>
+    <path d="M120 0v40l20 20"/>
+    <path d="M60 240v-50l20-20"/>
+  </g>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="2">
+    <circle cx="150" cy="80" r="6"/>
+    <circle cx="90" cy="170" r="6"/>
+    <circle cx="140" cy="60" r="4"/>
+    <circle cx="80" cy="190" r="4"/>
+  </g>
+</svg>
