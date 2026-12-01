@@ -1,15 +1,15 @@
 import { site } from "./site";
 
-export const aboutStats = [
-  { value: "2026", label: "registered with the CIPC" },
-  { value: "10", label: "co-operative members" },
-  { value: "5", label: "directors" },
-  { value: "6", label: "service areas" },
+export const aboutStats: { value: string; count?: number; label: string }[] = [
+  { value: "2026", label: "year we were founded" },
+  { value: "10", count: 10, label: "co-operative members" },
+  { value: "5", count: 5, label: "directors" },
+  { value: "6", count: 6, label: "service areas" },
 ];
 
 export const storyParagraphs = [
   "StrongHold Digital Solutions delivers software development and practical IT services that help organisations work smarter, stay connected and operate securely. We are software developers and technology service providers, and our work brings together programming, API integrations, IT support, systems administration, network security and cloud technologies.",
-  `We are registered as ${site.legalName} (CIPC registration number ${site.registrationNumber}) and are based in the Vaal. We chose the co-operative model on purpose: every member has a stake in the quality of our work, and every project has a named lead accountable for it.`,
+  `We are registered as ${site.legalName} and are based in the Vaal. We chose the co-operative model on purpose: every member has a stake in the quality of our work, and every project has a named lead accountable for it.`,
   "We choose tools and platforms according to your requirements, environment, security needs, budget and long-term support. We do not assume that one technology is right for every client.",
 ];
 
@@ -46,8 +46,6 @@ export const values = [
 export const companyDetails = [
   { label: "Trading name", value: site.name },
   { label: "Registered legal name", value: site.legalName },
-  { label: "CIPC registration number", value: site.registrationNumber },
-  { label: "Registration date", value: site.registrationDate },
   { label: "Service area", value: site.location },
   { label: "Remote services", value: "Available nationally by arrangement" },
 ];

@@ -11,7 +11,7 @@ export default function CoopModel() {
         />
         <div className="mt-10 grid gap-6 md:grid-cols-3">
           {coopPoints.map((point, index) => (
-            <div key={point.title} className="rounded-xl border border-line p-6">
+            <div key={point.title} data-anim className="rounded-xl border border-line p-6">
               <p className="flex h-10 w-10 items-center justify-center rounded-full bg-teal-100 font-display font-bold text-teal-700">
                 {index + 1}
               </p>

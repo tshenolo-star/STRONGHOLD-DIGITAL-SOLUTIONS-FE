@@ -6,6 +6,8 @@ import { navLinks, ctaLink } from "@/data/nav";
 import { serviceGroups } from "@/data/services";
 import { site } from "@/data/site";
 import { MailIcon, PhoneIcon, PinIcon } from "@/components/common/Icons";
+import CompanyProfile from "./CompanyProfile";
+import { legalLinks } from "@/data/nav";
 
 export default function Footer() {
   const { src, alt, width, height } = images.logoFull;
@@ -13,7 +15,7 @@ export default function Footer() {
   return (
     <footer className="bg-navy-900 bg-[url('/images/footer-pattern.svg')] text-white">
       <div className="container-x grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-[1.3fr_0.8fr_1.3fr_1.2fr]">
-        <div>
+        <div data-anim>
           <div className="inline-block rounded-lg bg-white p-3">
             <Image src={src} alt={alt} width={width} height={height} className="h-auto w-[180px]" />
           </div>
@@ -23,7 +25,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div>
+        <div data-anim>
           <h2 className="text-base font-bold">Pages</h2>
           <ul className="mt-4 space-y-2.5 text-sm">
             {[...navLinks, ctaLink].map((link) => (
@@ -36,7 +38,7 @@ export default function Footer() {
           </ul>
         </div>
 
-        <div>
+        <div data-anim>
           <h2 className="text-base font-bold">Services</h2>
           <ul className="mt-4 space-y-2.5 text-sm">
             {serviceGroups.map((group) => (
@@ -49,7 +51,7 @@ export default function Footer() {
           </ul>
         </div>
 
-        <div>
+        <div data-anim>
           <h2 className="text-base font-bold">Contact</h2>
           <ul className="mt-4 space-y-3 text-sm text-white/80">
             <li className="flex gap-3">
@@ -67,9 +69,21 @@ export default function Footer() {
           </ul>
         </div>
       </div>
+      <CompanyProfile />
       <div className="border-t border-white/10">
-        <div className="container-x py-5 text-xs text-white/60">
-          © {new Date().getFullYear()} {site.legalName}. Registration number {site.registrationNumber}. All rights reserved.
+        <div className="container-x flex flex-col gap-3 py-5 text-xs text-white/60 sm:flex-row sm:items-center sm:justify-between">
+          <p>
+            © {new Date().getFullYear()} {site.legalName}. All rights reserved.
+          </p>
+          <ul className="flex flex-wrap gap-x-5 gap-y-2">
+            {legalLinks.map((link) => (
+              <li key={link.href}>
+                <Link href={link.href} className="hover:text-teal-500">
+                  {link.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </footer>

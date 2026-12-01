@@ -3,8 +3,8 @@
 @tailwind utilities;
 
 @layer base {
-  html { scroll-behavior: smooth; }
-  body { @apply bg-white text-navy-900 font-body antialiased; }
+  html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; overflow-x: clip; }
+  body { @apply bg-white text-navy-900 font-body antialiased; overflow-x: clip; }
   h1, h2, h3, h4 { @apply font-display; }
   :focus-visible { outline: 3px solid #0FA9A6; outline-offset: 3px; border-radius: 4px; }
 }
@@ -16,6 +16,23 @@
   .btn-teal { @apply bg-teal-500 text-navy-900 hover:bg-[#2BC0BD]; }
   .btn-outline { @apply border border-navy-800 text-navy-800 hover:bg-navy-800 hover:text-white; }
   .btn-outline-light { @apply border border-white/60 text-white hover:bg-white hover:text-navy-900; }
+}
+
+@media (prefers-reduced-motion: no-preference) and (scripting: enabled) {
+  [data-anim] {
+    opacity: 0;
+    transform: translate3d(0, 64px, 0) scale(0.97);
+    transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: opacity, transform;
+  }
+  [data-anim="left"] { transform: translate3d(-90px, 0, 0); }
+  [data-anim="right"] { transform: translate3d(90px, 0, 0); }
+  [data-anim="zoom"] { transform: scale(0.88); }
+  [data-anim].is-visible {
+    opacity: 1;
+    transform: none;
+    will-change: auto;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

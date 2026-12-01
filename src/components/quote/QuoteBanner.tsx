@@ -18,10 +18,10 @@ export default function QuoteBanner() {
       </div>
       <div className="container-x relative grid items-center gap-10 py-16 md:py-20 lg:grid-cols-[1.2fr_1fr]">
         <div>
-          <h1 className="text-4xl font-bold leading-tight md:text-5xl">
+          <h1 data-anim className="text-4xl font-bold leading-tight md:text-5xl">
             Tell us about your project and get a written proposal
           </h1>
-          <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/85">
+          <p data-anim className="mt-5 max-w-xl text-lg leading-relaxed text-white/85">
             Share a few details and we will come back with questions, then a clear quote with scope, assumptions and
             timing. There is no pressure to buy.
           </p>

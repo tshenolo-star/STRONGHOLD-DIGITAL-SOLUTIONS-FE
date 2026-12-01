@@ -12,7 +12,7 @@ export default function TeamWorkstreams() {
         />
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {workstreams.map((stream) => (
-            <div key={stream.role} className="rounded-xl border border-white/15 p-6">
+            <div key={stream.role} data-anim className="rounded-xl border border-white/15 p-6">
               <h3 className="text-lg font-bold text-teal-500">{stream.role}</h3>
               <p className="mt-2 text-[15px] leading-relaxed text-white/80">{stream.responsibility}</p>
             </div>

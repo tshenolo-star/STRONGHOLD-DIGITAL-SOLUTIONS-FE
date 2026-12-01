@@ -17,3 +17,8 @@ export const contactContent = {
     text: `Thanks for reaching out. ${site.responseTime}`,
   },
 };
+
+export const contactServiceOptions = {
+  default: "Not sure yet",
+  freeCheck: "Free IT and security check",
+};

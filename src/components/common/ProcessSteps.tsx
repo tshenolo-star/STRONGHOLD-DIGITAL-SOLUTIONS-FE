@@ -11,7 +11,7 @@ export default function ProcessSteps() {
         />
         <ol className="mt-10 grid gap-8 md:grid-cols-5">
           {processSteps.map((step, index) => (
-            <li key={step.title} className="border-t-2 border-teal-500 pt-5">
+            <li key={step.title} data-anim className="border-t-2 border-teal-500 pt-5">
               <p className="font-display text-sm font-bold text-teal-700">Step {index + 1}</p>
               <h3 className="mt-1 text-lg font-bold">{step.title}</h3>
               <p className="mt-2 text-[15px] leading-relaxed text-navy-700">{step.text}</p>

@@ -1,8 +1,8 @@
 "use client";
 
-import { FormEvent, useCallback, useState } from "react";
+import { FormEvent, useCallback, useEffect, useState } from "react";
 import { serviceGroups } from "@/data/services";
-import { contactContent } from "@/data/contact";
+import { contactContent, contactServiceOptions } from "@/data/contact";
 import { sendContact } from "@/app/api/enpoints/rest-api/contact";
 import ContactToast from "./ContactToast";
 
@@ -15,6 +15,14 @@ export default function ContactForm() {
   const [status, setStatus] = useState<Status>("idle");
   const [message, setMessage] = useState("");
   const [showToast, setShowToast] = useState(false);
+  const [service, setService] = useState<string>(contactServiceOptions.default);
+
+  useEffect(() => {
+    const requested = new URLSearchParams(window.location.search).get("service");
+    if (!requested) return;
+    const options: string[] = [contactServiceOptions.default, contactServiceOptions.freeCheck, ...serviceGroups.map((group) => group.title)];
+    if (options.includes(requested)) setService(requested);
+  }, []);
 
   const closeToast = useCallback(() => setShowToast(false), []);
 
@@ -45,6 +53,7 @@ export default function ContactForm() {
     setMessage(contactContent.form.success);
     setShowToast(true);
     form.reset();
+    setService(contactServiceOptions.default);
   }
 
   const disabled = status === "sending";
@@ -78,8 +87,15 @@ export default function ContactForm() {
         </label>
         <label data-reveal className="block text-sm font-semibold">
           I am interested in
-          <select name="service" className={fieldClass} defaultValue="Not sure yet" disabled={disabled}>
-            <option>Not sure yet</option>
+          <select
+            name="service"
+            className={fieldClass}
+            value={service}
+            onChange={(event) => setService(event.target.value)}
+            disabled={disabled}
+          >
+            <option>{contactServiceOptions.default}</option>
+            <option>{contactServiceOptions.freeCheck}</option>
             {serviceGroups.map((group) => (
               <option key={group.id}>{group.title}</option>
             ))}

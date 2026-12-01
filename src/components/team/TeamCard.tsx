@@ -13,7 +13,7 @@ const initialsOf = (name: string) =>
 
 export default function TeamCard({ member }: { member: Member }) {
   return (
-    <article className="overflow-hidden rounded-lg border border-line bg-white">
+    <article data-anim className="overflow-hidden rounded-lg border border-line bg-white">
       {member.photo ? (
         <Image
           src={member.photo}

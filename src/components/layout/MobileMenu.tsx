@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { ctaLink, navLinks } from "@/data/nav";
 
 export default function MobileMenu() {
@@ -10,11 +10,24 @@ export default function MobileMenu() {
   const pathname = usePathname();
   const links = [...navLinks, ctaLink];
 
+  useEffect(() => {
+    setOpen(false);
+  }, [pathname]);
+
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [open]);
+
   return (
     <div className="xl:hidden">
       <button
         type="button"
-        className="rounded-lg border border-line p-2"
+        className="flex h-11 w-11 items-center justify-center rounded-lg border border-line"
         aria-expanded={open}
         aria-controls="mobile-nav"
         aria-label={open ? "Close menu" : "Open menu"}
@@ -25,16 +38,23 @@ export default function MobileMenu() {
         </svg>
       </button>
 
-      {open && (
-        <nav id="mobile-nav" aria-label="Mobile" className="absolute inset-x-0 top-full border-b border-line bg-white">
+      <nav
+        id="mobile-nav"
+        aria-label="Mobile"
+        aria-hidden={!open}
+        className={`absolute inset-x-0 top-full grid bg-white transition-[grid-template-rows,opacity,visibility] duration-300 ease-out ${
+          open ? "visible grid-rows-[1fr] border-b border-line opacity-100" : "invisible grid-rows-[0fr] opacity-0"
+        }`}
+      >
+        <div className="overflow-hidden">
           <ul className="container-x flex flex-col py-3">
             {links.map((link) => (
               <li key={link.href}>
                 <Link
                   href={link.href}
-                  onClick={() => setOpen(false)}
+                  tabIndex={open ? 0 : -1}
                   aria-current={pathname === link.href ? "page" : undefined}
-                  className={`block border-b border-line py-3 text-base font-semibold ${
+                  className={`block border-b border-line py-3 text-base font-semibold last:border-b-0 ${
                     pathname === link.href ? "text-teal-700" : "text-navy-800"
                   }`}
                 >
@@ -43,8 +63,8 @@ export default function MobileMenu() {
               </li>
             ))}
           </ul>
-        </nav>
-      )}
+        </div>
+      </nav>
     </div>
   );
 }

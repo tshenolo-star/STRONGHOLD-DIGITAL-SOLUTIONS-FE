@@ -8,3 +8,8 @@ export const navLinks = [
 ];
 
 export const ctaLink = { href: "/quote", label: "Request a quote" };
+
+export const legalLinks = [
+  { href: "/terms", label: "Terms of Service" },
+  { href: "/privacy", label: "Privacy Policy" },
+];

@@ -5,8 +5,6 @@ export const site = {
   tagline: "Technology. Security. Innovation.",
   description:
     "StrongHold Digital Solutions is a South African technology company providing software development, IT support, cybersecurity, cloud and network services to businesses and individuals in the Vaal and across South Africa.",
-  registrationNumber: "2026/004687/24",
-  registrationDate: "6 November 2026",
   email: "tshenololekepa@gmail.com",
   phone: "072 503 6443",
   whatsapp: "27725036443",

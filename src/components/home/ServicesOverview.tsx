@@ -18,9 +18,9 @@ export default function ServicesOverview() {
         <div className="mt-10 grid gap-7 sm:grid-cols-2">
 
           {serviceGroups.map((group) => (
+            <div key={group.id} data-anim className="flex">
             <article
-              key={group.id}
-              className="group flex flex-col overflow-hidden rounded-2xl border border-line bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+              className="group flex w-full flex-col overflow-hidden rounded-2xl border border-line bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
             >
 
               {/* Image at the top */}
@@ -72,6 +72,7 @@ export default function ServicesOverview() {
 
               </div>
             </article>
+            </div>
           ))}
 
         </div>

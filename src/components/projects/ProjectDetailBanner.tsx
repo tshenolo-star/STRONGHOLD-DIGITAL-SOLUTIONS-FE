@@ -14,8 +14,8 @@ export default function ProjectDetailBanner({ project }: { project: Project }) {
             <span className="text-sm font-semibold text-white/80">{project.type}</span>
             <span className="text-sm font-semibold text-amber-500">{project.status}</span>
           </div>
-          <h1 className="mt-4 text-4xl font-bold leading-tight md:text-5xl">{project.title}</h1>
-          <p className="mt-4 text-xl font-semibold text-teal-500">{project.tagline}</p>
+          <h1 data-anim className="mt-4 text-4xl font-bold leading-tight md:text-5xl">{project.title}</h1>
+          <p data-anim className="mt-4 text-xl font-semibold text-teal-500">{project.tagline}</p>
           <p className="mt-4 max-w-xl text-lg leading-relaxed text-white/80">{project.summary}</p>
         </div>
         <Image src={project.image} alt={project.imageAlt} width={640} height={440} className="aspect-[16/11] w-full rounded-lg object-cover" />

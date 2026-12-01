@@ -13,7 +13,7 @@ export default function FaqSection({ title = "Frequently asked questions", faqs 
         <SectionHeading title={title} text="Cannot find your answer? Send us a message and we will help." />
         <div className="space-y-3">
           {faqs.map((faq) => (
-            <details key={faq.question} className="group rounded-xl border border-line bg-white p-5">
+            <details key={faq.question} data-anim className="group rounded-xl border border-line bg-white p-5">
               <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-bold">
                 {faq.question}
                 <span className="text-xl text-teal-700 transition-transform group-open:rotate-45" aria-hidden="true">

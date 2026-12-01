@@ -1,17 +1,14 @@
 import SectionHeading from "@/components/common/SectionHeading";
-import { clientSegments } from "@/data/home";
+import { clientSegments, industriesSection } from "@/data/home";
 
 export default function ClientsServed() {
   return (
-    <section className="py-16 md:py-24">
+    <section id={industriesSection.id} className="scroll-mt-24 py-16 md:py-24">
       <div className="container-x">
-        <SectionHeading
-          title="Who we support"
-          text="We work with businesses and individuals, and tailor the service to the size of your environment and the support you need."
-        />
+        <SectionHeading title={industriesSection.title} text={industriesSection.text} />
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {clientSegments.map((segment) => (
-            <div key={segment.title} className="rounded-xl border border-line p-6">
+            <div key={segment.title} data-anim className="rounded-xl border border-line p-6">
               <h3 className="text-lg font-bold">{segment.title}</h3>
               <p className="mt-2 text-[15px] leading-relaxed text-navy-700">{segment.text}</p>
             </div>

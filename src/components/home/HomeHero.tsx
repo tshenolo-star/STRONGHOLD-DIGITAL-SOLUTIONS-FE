@@ -19,20 +19,20 @@ export default function HomeHero() {
 
       <div className="container-x relative grid items-center gap-12 py-16 md:py-24 lg:grid-cols-[1.15fr_0.85fr]">
         <div>
-          <h1 className="text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
+          <h1 data-anim className="text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
             Dependable software, IT support and cybersecurity for businesses in the Vaal and beyond.
           </h1>
-          <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/80">
+          <p data-anim className="mt-6 max-w-xl text-lg leading-relaxed text-white/80">
             StrongHold develops software, supports your IT, secures your network and runs your cloud services, so you
             can focus on your business.
           </p>
-          <div className="mt-8 flex flex-wrap gap-3">
+          <div data-anim className="mt-8 flex flex-wrap gap-3">
             <Link href="/quote" className="btn btn-teal">Request a quote</Link>
             <Link href="/projects" className="btn btn-outline-light">See our work</Link>
           </div>
         </div>
 
-        <div className="rounded-lg bg-white p-5 text-navy-900 sm:p-6">
+        <div data-anim="right" className="rounded-lg bg-white p-5 text-navy-900 sm:p-6">
           <p className="font-display text-lg font-bold">What we can help with</p>
           <ul className="mt-4 divide-y divide-line">
             {serviceGroups.map((group) => {

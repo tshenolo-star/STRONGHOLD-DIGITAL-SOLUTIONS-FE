@@ -11,7 +11,7 @@ export default function CtaBand({
 }: Props) {
   return (
     <section className="bg-teal-100">
-      <div className="container-x flex flex-col items-start justify-between gap-6 py-14 md:flex-row md:items-center">
+      <div data-anim className="container-x flex flex-col items-start justify-between gap-6 py-14 md:flex-row md:items-center">
         <div>
           <h2 className="text-2xl font-bold md:text-3xl">{title}</h2>
           <p className="mt-2 max-w-xl text-navy-800">{text}</p>

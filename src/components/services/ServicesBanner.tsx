@@ -7,10 +7,10 @@ export default function ServicesBanner() {
     <section className="border-b border-line bg-mist">
       <div className="container-x grid items-center gap-12 py-16 md:py-20 lg:grid-cols-[1.1fr_0.9fr]">
         <div>
-          <h1 className="text-4xl font-bold leading-tight md:text-5xl">
+          <h1 data-anim className="text-4xl font-bold leading-tight md:text-5xl">
             Software, IT support, security and cloud from one dependable team
           </h1>
-          <p className="mt-5 max-w-xl text-lg leading-relaxed text-navy-700">
+          <p data-anim className="mt-5 max-w-xl text-lg leading-relaxed text-navy-700">
             Choose one service or combine them. Every project starts with a conversation about what you need, and ends
             with a system you understand.
           </p>

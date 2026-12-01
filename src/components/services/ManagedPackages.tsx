@@ -14,7 +14,7 @@ export default function ManagedPackages() {
         />
         <div className="mt-10 grid gap-6 lg:grid-cols-3">
           {supportPackages.map((pack) => (
-            <div key={pack.name} className="flex flex-col rounded-lg border border-white/15 p-7">
+            <div key={pack.name} data-anim className="flex flex-col rounded-lg border border-white/15 p-7">
               <h3 className="text-xl font-bold text-teal-500">{pack.name}</h3>
               <p className="mt-2 text-white/75">{pack.forWho}</p>
               <div className="mt-6 flex-1">
