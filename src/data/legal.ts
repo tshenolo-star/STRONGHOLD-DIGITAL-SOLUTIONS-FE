@@ -1,3 +1,4 @@
+
 import { site } from "./site";
 
 export type LegalSection = {
@@ -65,14 +66,17 @@ export const termsDocument: LegalDocument = {
       id: "payment",
       heading: "Fees and payment",
       paragraphs: [
-        "Fees, deposits, payment terms and any recurring support charges are set out in your quote or agreement. Invoices are payable by the due date shown on the invoice. We may pause work or support on accounts that are overdue.",
+        "Fees, deposits, payment milestones, payment terms, recurring support charges and applicable cancellation terms will be set out in the quote or written agreement. Invoices are payable by the due date shown on the invoice.",
+        "Where applicable, work may commence after the required deposit or initial payment has been received. We may suspend work or services for overdue payments after providing reasonable notice, subject to applicable law and the terms of the relevant agreement.",
+        "Any cancellation, refund or termination arrangements will be governed by the applicable quote, agreement and law.",
       ],
     },
     {
       id: "intellectual-property",
       heading: "Intellectual property",
       paragraphs: [
-        "The content, logo and design of this website belong to us or our licensors and may not be copied or reused without our permission. Ownership of work we build for you is set out in your agreement. Unless agreed otherwise, we keep the right to reuse our general methods, tools and know-how.",
+        "The content, logo and design of this website belong to us or our licensors and may not be copied or reused without permission. Ownership and permitted use of project-specific deliverables, software, source code, documentation and other work created for a client will be set out in the applicable written quote, proposal or agreement.",
+        "Unless otherwise agreed in writing, we retain ownership of our pre-existing tools, libraries, frameworks, templates, methodologies, know-how and reusable components. Third-party software and open-source components remain subject to their respective licences.",
       ],
     },
     {
@@ -100,7 +104,7 @@ export const termsDocument: LegalDocument = {
       id: "changes",
       heading: "Changes to these terms",
       paragraphs: [
-        "We may update these terms from time to time. The date at the top of this page shows when they were last changed. Continued use of the website after a change means you accept the updated terms.",
+        "We may update these website terms from time to time. Updated terms will be published on this page with a revised date. Changes to terms governing an existing client engagement will be communicated and agreed where required by the applicable agreement or law.",
       ],
     },
     {
@@ -133,7 +137,9 @@ export const privacyDocument: LegalDocument = {
     {
       id: "what-we-collect",
       heading: "What we collect",
-      paragraphs: ["We only collect what we need to respond to you and deliver our services:"],
+      paragraphs: [
+        "We only collect what we need to respond to you and deliver our services:",
+      ],
       points: [
         "Contact details you give us in the contact or quote forms, such as your name, email address and phone number.",
         "The details of your enquiry, such as the service you are interested in, your company, your business type and the message you write.",
@@ -150,20 +156,22 @@ export const privacyDocument: LegalDocument = {
         "To keep our website and systems secure and prevent abuse such as spam.",
         "To meet our legal and accounting obligations.",
       ],
-      paragraphs: ["We do not sell your personal information and we do not use it for unrelated marketing without your consent."],
+      paragraphs: [
+        "We do not sell your personal information and we do not use it for unrelated marketing without your consent.",
+      ],
     },
     {
       id: "how-it-is-handled",
       heading: "How your information is handled",
       paragraphs: [
-        "Messages sent through our forms are delivered to us by email, and a confirmation copy is sent to the address you provide. We use trusted service providers for hosting and email delivery. They may process information on our behalf, and only for that purpose. Some providers may store data outside South Africa, and we choose providers that protect personal information appropriately.",
+        "Information submitted through our website forms is processed to enable us to respond to your enquiry. We use hosting, email delivery and other service providers where necessary to operate our website and provide our services. These providers may process personal information on our behalf, subject to appropriate safeguards and applicable law. Some providers may process or store information outside South Africa, where applicable cross-border processing requirements will be considered.",
       ],
     },
     {
       id: "cookies",
       heading: "Cookies and tracking",
       paragraphs: [
-        "At the time of writing, this website does not use advertising or tracking cookies. If we add analytics or similar tools in future, we will update this policy.",
+        "Our website may use cookies or similar technologies necessary for its operation. If we introduce analytics, advertising or other tracking technologies, we will update this policy to explain their use and any applicable choices available to visitors.",
       ],
     },
     {
@@ -185,21 +193,26 @@ export const privacyDocument: LegalDocument = {
       heading: "Your rights",
       paragraphs: ["Under POPIA you may:"],
       points: [
-        "Ask us whether we hold personal information about you and request a copy of it.",
-        "Ask us to correct or delete information that is inaccurate, outdated or no longer needed.",
-        "Object to us processing your information, or withdraw consent you have given us.",
-        "Complain to the Information Regulator if you believe we have not handled your information lawfully. Details are available at inforegulator.org.za.",
+        "Request confirmation of whether we hold personal information about you and, where permitted by law, request access to that information.",
+        "Request correction or deletion of personal information that is inaccurate, incomplete, outdated, misleading or unlawfully obtained, or that we are no longer authorised to retain.",
+        "Object to processing where permitted by POPIA, or withdraw consent where processing is based on consent.",
+        "Request information about the identity of third parties who have received your personal information, where permitted by law.",
+        "Lodge a complaint with the Information Regulator of South Africa if you believe your personal information has been handled unlawfully.",
       ],
     },
     {
       id: "children",
       heading: "Children",
-      paragraphs: ["Our services are aimed at businesses and adults. We do not knowingly collect personal information from children."],
+      paragraphs: [
+        "Our website and services are primarily intended for businesses and adults. We do not knowingly collect personal information from children unless permitted by law and where the required safeguards or consent are in place.",
+      ],
     },
     {
       id: "changes",
       heading: "Changes to this policy",
-      paragraphs: ["We may update this policy from time to time. The date at the top of this page shows when it was last changed."],
+      paragraphs: [
+        "We may update this policy from time to time. The date at the top of this page shows when it was last changed.",
+      ],
     },
     {
       id: "contact",
