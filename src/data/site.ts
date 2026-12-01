@@ -5,12 +5,12 @@ export const site = {
   tagline: "Technology. Security. Innovation.",
   description:
     "StrongHold Digital Solutions is a South African technology company providing software development, IT support, cybersecurity, cloud and network services to businesses and individuals in the Vaal and across South Africa.",
-  email: "tshenololekepa@gmail.com",
+  email: "info@stronghold-it.co.za",
   phone: "072 503 6443",
   whatsapp: "27725036443",
   location: "Vaal and surrounding areas, South Africa",
   hours: "Weekdays from 07:30",
-  responseTime: "We reply within one working day.",
+  responseTime: "We will get back to you within 24 hours",
 };
 
 export const socials = [
