@@ -81,23 +81,45 @@ export const clientSegments = [
 
 export const testimonialsSection = {
   title: "What clients say",
-  text: "Feedback from the businesses we work with will appear here.",
+  text: "Recent reviews from the people and businesses we have worked with.",
 };
 
-export const testimonials = [
+export type Testimonial = {
+  quote: string;
+  name: string;
+  role: string;
+  /**
+   * Company logo shown in the small circle at the bottom right of the card.
+   * 1. Put the image in public/images/clients/ (for example acme.png)
+   * 2. Set logo to "/images/clients/acme.png"
+   * Leave it as "" to show an empty circle.
+   */
+  logo: string;
+};
+
+export const testimonials: Testimonial[] = [
   {
-    quote: "Placeholder testimonial. Replace this text with a real quote from a client once you have their permission to share it.",
-    name: "Client name",
-    role: "Role, Company",
+    quote: "The team genuinely cared about helping me. Their service was clear. Best quality and completed on time.",
+    name: "Makhubalo Majola",
+    role: "Google review",
+    logo: "",
   },
   {
-    quote: "Placeholder testimonial. Replace this text with a real quote from a client once you have their permission to share it.",
-    name: "Client name",
-    role: "Role, Company",
+    quote: "My Laptop is running smoothly and everything is working well thank you for the great service",
+    name: "Mandz Ramz",
+    role: "Google review",
+    logo: "",
   },
   {
-    quote: "Placeholder testimonial. Replace this text with a real quote from a client once you have their permission to share it.",
-    name: "Client name",
-    role: "Role, Company",
+    quote: "It was great working with them it was a great experience. I would definitely return when I have another project",
+    name: "Rethabile Mpho Sehloho",
+    role: "Google review",
+    logo: "",
+  },
+  {
+    quote: "The team genuinely cared about helping me. Their service was clear, best quality and completed on time.",
+    name: "Noluthando Tshabalala Thando",
+    role: "Google review",
+    logo: "",
   },
 ];
