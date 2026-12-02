@@ -14,15 +14,15 @@ export const team: Member[] = [
     name: "TSHENOLO LEKEPA",
     role: "Director",
   },
-  { name: "SENOKO THATO LONIA", role: "Director" },
+  { name: "SENOKO THATO", role: "Director" },
   { name: "MALINDI MUSA", role: "Director" },
-  { name: "MACHOBANE RETHABILE ANNA", role: "Director" },
+  { name: "MACHOBANE RETHABILE", role: "Director" },
   { name: "MABITLE LERATO", role: "Director" },
   { name: "KIBI TOHELO EMMANUEL", role: "Member" },
   { name: "MOLAWA MAMPOLAI", role: "Member" },
-  { name: "NHLAPO THANDIWE YVONNE", role: "Member" },
+  { name: "NHLAPO THANDIWE", role: "Member" },
   { name: "DZANIBE PRUDENCE SINEZIWE", role: "Member" },
-  { name: "MOLELEKWA MOCWANA AZARIEL", role: "Member" },
+  { name: "MOLELEKWA MOCWANA", role: "Member" },
 ];
 
 export const workstreams: Workstream[] = [
